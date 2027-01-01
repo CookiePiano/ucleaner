@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.cookiepiano.UCleaner</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>MIT OR Apache-2.0</project_license>
+  <name>UCleaner</name>
+  <summary>Remove files that your computer no longer needs</summary>
+  <summary xml:lang="ko">컴퓨터에 더는 필요 없는 파일을 정리합니다</summary>
+  <developer id="io.github.cookiepiano">
+    <name>UCleaner contributors</name>
+  </developer>
+  <description>
+    <p>UCleaner shows how much space you can free up as soon as it opens, and one click does the rest. It removes temporary files of browsers and apps, old system logs, error reports, installers kept by the system and photo previews. Your photos, documents and passwords stay safe. The trash is only emptied if you switch it on.</p>
+    <p xml:lang="ko">UCleaner는 켜자마자 정리할 수 있는 용량을 보여 주고, 버튼 한 번으로 정리를 끝냅니다. 인터넷과 앱의 임시 파일, 오래된 시스템 기록, 오류 보고서, 시스템이 받아 둔 설치 파일, 사진 미리보기를 지웁니다. 사진, 문서, 비밀번호는 지우지 않습니다. 휴지통은 직접 켰을 때만 비웁니다.</p>
+  </description>
+  <url type="homepage">https://github.com/CookiePiano/ucleaner</url>
+  <launchable type="desktop-id">io.github.cookiepiano.UCleaner.desktop</launchable>
+  <content_rating type="oars-1.1"/>
+  <releases>
+    <release version="0.1.0" date="2027-01-02"/>
+  </releases>
+</component>

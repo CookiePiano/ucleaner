@@ -1,0 +1,24 @@
+[package]
+name = "ucleaner"
+description = "A simple one-click cleaner for Ubuntu"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+iced = { version = "0.14", default-features = false, features = ["advanced", "advanced-shaping", "canvas", "crisp", "linux-theme-detection", "thread-pool", "tiny-skia", "wayland", "web-colors", "x11"] }
+serde.workspace = true
+serde_json.workspace = true
+toml = "1"
+ucleaner-core = { path = "../ucleaner-core" }
+
+[dev-dependencies]
+iced_test = "0.14"
+iced_tiny_skia = "0.14"
+tempfile.workspace = true
+tiny-skia = "0.11"
+
+[lints]
+workspace = true

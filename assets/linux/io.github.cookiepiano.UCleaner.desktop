@@ -1,0 +1,16 @@
+[Desktop Entry]
+Type=Application
+Name=UCleaner
+GenericName=System Cleaner
+GenericName[ko]=시스템 정리
+Comment=Remove files that your computer no longer needs
+Comment[ko]=컴퓨터에 더는 필요 없는 파일을 정리합니다
+Exec=ucleaner
+TryExec=ucleaner
+Icon=io.github.cookiepiano.UCleaner
+Terminal=false
+StartupNotify=false
+StartupWMClass=io.github.cookiepiano.UCleaner
+Categories=System;
+Keywords=clean;cleaner;disk;space;storage;cache;temporary;junk;
+Keywords[ko]=정리;청소;디스크;용량;공간;저장;캐시;임시;

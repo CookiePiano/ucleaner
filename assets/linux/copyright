@@ -1,0 +1,17 @@
+Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
+Upstream-Name: UCleaner
+Source: https://github.com/CookiePiano/ucleaner
+
+Files: *
+Copyright: 2027 UCleaner contributors
+License: MIT or Apache-2.0
+
+License: MIT
+ The full text is in /usr/share/doc/ucleaner/LICENSE-MIT.
+
+License: Apache-2.0
+ The full text is in /usr/share/doc/ucleaner/LICENSE-APACHE.
+
+Comment:
+ The licenses of the font, icons and libraries that are part of the programs
+ are in /usr/share/doc/ucleaner/THIRD-PARTY-NOTICES.txt.
